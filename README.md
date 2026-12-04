@@ -1,32 +1,27 @@
 
 <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b8acb&height=200&section=header&text=Qasim%20Rizvi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%7C%20Full-Stack%20%7C%20Cybersecurity&descAlignY=58&descSize=16" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b8acb&height=200&section=header&text=Qasim%20Rizvi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Creative%20Builder&descAlignY=58&descSize=16" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Full-Stack+Developer;Exploring+Cybersecurity+%26+Ethical+Hacking;Learning+Blue+Team+%26+SOC+Operations;Building+Ideas+Into+Reality" alt="Typing SVG" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Exploring+Cybersecurity+%26+Ethical+Hacking;Learning+Blue+Team+%26+SOC+Operations;Building+Ideas+Into+Reality" alt="Typing SVG" />
+<br/>
 
-</div>
-
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Exploring+Cybersecurity+%26+Ethical+Hacking;Learning+Blue+Team+%26+SOC+Operations;Building+Ideas+Into+Reality" alt="Typing SVG" />
-
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=AI%2FML+Enthusiast;Full-Stack+Developer;Exploring+Cybersecurity;Building+Ideas+Into+Reality" alt="Typing SVG" />
+<a href="https://portfolio-qasim-rizviii.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-8B7CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/qasim-rizvi-890578393/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/QasimRizvii">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/QasimRizvi">
+<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<p>
-  <a href="https://portfolio-qasim-rizviii.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B7CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/qasim-rizvi-890578393/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/QasimRizvii"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://leetcode.com/QasimRizvi"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-</p>
-
 </div>
 
----
 
 ## 🌷 About Me
 
