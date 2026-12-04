@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b8acb&height=200&section=header&text=Qasim%20Rizvi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Creative%20Builder&descAlignY=58&descSize=16" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Exploring+Cybersecurity+%26+Ethical+Hacking;Learning+Blue+Team+%26+SOC+Operations;Building+Ideas+Into+Reality" alt="Typing SVG" />
+
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=AI%2FML+Enthusiast;Full-Stack+Developer;Exploring+Cybersecurity;Building+Ideas+Into+Reality" alt="Typing SVG" />
@@ -24,7 +25,8 @@ Hello! I'm **Qasim Rizvi**, an aspiring AI/ML Engineer and Full-Stack Developer.
 
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 💻 Building modern web applications and software products.
-- 🔐 Exploring Cybersecurity and secure development.
+- 🔐 Exploring Cybersecurity, Ethical Hacking and Security Fundamentals.
+- 🛡️ Interested in Blue Team, SOC Operations, Threat Hunting and Incident Response.
 - 🎨 Interested in 3D design and creative technology.
 - 🌱 Continuously learning, experimenting and improving.
 - 🚀 Turning ideas into meaningful projects.
@@ -59,6 +61,31 @@ Hello! I'm **Qasim Rizvi**, an aspiring AI/ML Engineer and Full-Stack Developer.
 </p>
 
 ---
+
+## 🔐 Cybersecurity
+
+Currently exploring cybersecurity and developing foundational security skills.
+
+**Areas of Interest**
+
+<p>
+  <img src="https://img.shields.io/badge/Cybersecurity-Learning-7C83FD?style=for-the-badge&logo=hackthebox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blue_Team-Exploring-16A085?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SOC_Operations-Learning-3498DB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Threat_Hunting-Exploring-8E44AD?style=for-the-badge" />
+</p>
+
+**What I'm Learning**
+
+- Network Security and Networking Fundamentals
+- Linux and Operating System Security
+- Security Monitoring and Log Analysis
+- SOC Operations and Incident Response
+- Threat Hunting and Defensive Security
+- Ethical Hacking Fundamentals
+
+</p>
+
 
 
 ## 🚀 Featured Projects
