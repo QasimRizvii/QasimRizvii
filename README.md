@@ -109,7 +109,7 @@ A platform focused on discovering and exploring opportunities.
 </td>
 <td width="50%" valign="top">
 
-<h3>🎓 SkillSphere AI</h3>
+<h3>🎓 SkillSphere</h3>
 
 An AI-powered learning platform designed to make skill development accessible.
 
