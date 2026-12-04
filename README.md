@@ -60,44 +60,54 @@ Hello! I'm **Qasim Rizvi**, an aspiring AI/ML Engineer and Full-Stack Developer.
 
 ---
 
+
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔭 SuperScout
+<h3>🔭 SuperScout</h3>
 
-A project focused on discovering and exploring opportunities.
+A platform focused on discovering and exploring opportunities.
 
-<a href="https://github.com/QasimRizvii/SuperScout">View Repository →</a>
+<a href="https://github.com/QasimRizvii/SuperScout">
+<strong>View Repository →</strong>
+</a>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎓 SkillSphere AI
+<h3>🎓 SkillSphere AI</h3>
 
-An AI-powered learning platform concept for making skill development accessible.
+An AI-powered learning platform designed to make skill development accessible.
+
+<em>🚧 In Development</em>
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🔥 Fire CareHouse
+<h3>🔥 Fire CareHouse</h3>
 
-A fire safety e-commerce platform project.
+A fire safety e-commerce platform with account-based shopping.
+
+<em>🚧 In Development</em>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚨 EvacuAI
+<h3>🚨 EvacuAI</h3>
 
-An AI-powered fire evacuation project concept.
+An AI-powered fire evacuation research project.
+
+<em>🚧 In Development</em>
 
 </td>
 </tr>
 </table>
+
 
 ---
 
