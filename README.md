@@ -1,16 +1,145 @@
-## Hi there 👋
 
-<!--
-**QasimRizvii/QasimRizvii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b8acb&height=200&section=header&text=Qasim%20Rizvi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Creative%20Builder&descAlignY=58&descSize=16" width="100%" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=AI%2FML+Enthusiast;Full-Stack+Developer;Exploring+Cybersecurity;Building+Ideas+Into+Reality" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://portfolio-qasim-rizviii.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B7CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/qasim-rizvi-890578393/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/QasimRizvii"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/QasimRizvi"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+</p>
+
+</div>
+
+---
+
+## 🌷 About Me
+
+Hello! I'm **Qasim Rizvi**, an aspiring AI/ML Engineer and Full-Stack Developer.
+
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Building modern web applications and software products.
+- 🔐 Exploring Cybersecurity and secure development.
+- 🎨 Interested in 3D design and creative technology.
+- 🌱 Continuously learning, experimenting and improving.
+- 🚀 Turning ideas into meaningful projects.
+
+---
+
+## 🧰 Tech Stack
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,js" />
+</p>
+
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react" />
+</p>
+
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
+</p>
+
+### Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### AI / ML and Tools
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,git,github,postman,vscode,blender" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🔭 SuperScout
+
+A project focused on discovering and exploring opportunities.
+
+<a href="https://github.com/QasimRizvii/SuperScout">View Repository →</a>
+
+</td>
+<td width="50%">
+
+### 🎓 SkillSphere AI
+
+An AI-powered learning platform concept for making skill development accessible.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🔥 Fire CareHouse
+
+A fire safety e-commerce platform project.
+
+</td>
+<td width="50%">
+
+### 🚨 EvacuAI
+
+An AI-powered fire evacuation project concept.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=QasimRizvii&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=QasimRizvii&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=QasimRizvii&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/QasimRizvii/QasimRizvii/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating and building meaningful things.
+
+<div align="center">
+
+<a href="https://portfolio-qasim-rizviii.vercel.app/">Portfolio</a> •
+<a href="https://www.linkedin.com/in/qasim-rizvi-890578393/">LinkedIn</a> •
+<a href="https://github.com/QasimRizvii">GitHub</a> •
+<a href="https://leetcode.com/QasimRizvi">LeetCode</a>
+
+<br/><br/>
+
+### ✨ In pursuit of a better version of myself.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b8acb&height=110&section=footer" width="100%" />
+
+</div>
