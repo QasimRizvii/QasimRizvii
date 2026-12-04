@@ -1,6 +1,15 @@
 
 <div align="center">
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:9b8acb&height=200&section=header&text=Qasim%20Rizvi&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%2FML%20Enthusiast%20%7C%20Creative%20Builder&descAlignY=58&descSize=16" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Exploring+Cybersecurity+%26+Ethical+Hacking;Learning+Blue+Team+%26+SOC+Operations;Building+Ideas+Into+Reality" alt="Typing SVG" />
+
+</div>
+
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Exploring+Cybersecurity+%26+Ethical+Hacking;Learning+Blue+Team+%26+SOC+Operations;Building+Ideas+Into+Reality" alt="Typing SVG" />
 
 
